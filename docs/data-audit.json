@@ -1,0 +1,15 @@
+{
+  "csv_rows": 2840,
+  "anki_rows": 2840,
+  "matched_all_fields": true,
+  "unique_import": 2840,
+  "old": 400,
+  "overlap": 176,
+  "union": 3064,
+  "source_unverified_input": 200,
+  "legacy_meaning_preserved": 105,
+  "legacy_pos_preserved": 4,
+  "sqlite_integrity": "ok",
+  "linguistic_review": "pending",
+  "source_authenticity": "not independently verified"
+}

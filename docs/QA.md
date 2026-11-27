@@ -1,0 +1,6 @@
+# Quality assurance — V3.0 beta
+- Data: CSV vs Anki exact match all fields, 2,840 rows each; 3,064 unique combined; no blank required source fields; SQLite integrity_check ok.
+- JavaScript: node --check passed.
+- Browser: Chromium rendered desktop (1440px) and mobile (390px); no horizontal overflow at 390px. Smoke test passed: search enhance, display definition, add unique personal word, use it in flashcard, XP +10, streak 1, serialization of saved state, MC/reverse/typing/scramble/match each exercised with correct answer. No JS runtime errors observed in smoke test.
+- Limitation: browser policy blocks file and localhost navigation in test environment. Tests used HTML rendered via set_content with an in-memory localStorage substitute, not actual persistent browser storage. No claim of verified reload, real device, accessibility conformance, TTS, service worker offline/install, production Pages or all edge cases. Test these on target origin. Screenshots are actual rendered HTML in test harness; data for test word not included in distribution.
+- Editorial: no independent linguistic or source authenticity review; 200 entries explicitly unverified, other references supplied by user; 224 starter-only words have no full definitions/examples. Audit content rights and brand trademark before public/commercial release.
