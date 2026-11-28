@@ -15,3 +15,6 @@ Uji regresi tambahan: pencarian, tambah kata, enam permainan dengan jawaban bena
 
 ## V3.2.1
 Storage Manager: audit sehat dan korupsi sintetis (duplikasi/review yatim), estimasi kuota simulasi, benchmark 10.000 (13.064 total, readback identik, database uji dihapus), impor CSV via UI 10.000, zero pageerror, regresi migrasi/rollback/konflik dan enam game lulus. Hasil pengukuran dalam `STORAGE_BENCHMARK.json`; bukan performa native. Seed identik; tidak ada data sintetis dalam distribusi.
+
+## V3.3
+Lulus simulasi Chromium: prefix/substring, ukuran halaman dan navigasi awal/akhir/jump, filter kategori/favorit, edit/hapus refresh indeks, upgrade schema 1→2, state identik, benchmark terisolasi 25.000 total melalui tiga batch CSV sintetis (readback/cleanup/indeks terverifikasi), regresi migrasi/undo/rollback/revisi serta 6 game. Node syntax check lulus. Navigasi ke origin uji tetap diblokir, sehingga hasil bukan native; `docs/SEARCH_BENCHMARK.json` menyimpan angka simulasi. Tidak mengubah seed 3.064 entri.

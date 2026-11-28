@@ -1,0 +1,40 @@
+{
+  "environment": "Chromium simulated IndexedDB; not native performance",
+  "benchmark": {
+    "total": 25000,
+    "added": 21936,
+    "batches": [
+      {
+        "count": 10000,
+        "ms": 324
+      },
+      {
+        "count": 10000,
+        "ms": 632
+      },
+      {
+        "count": 1936,
+        "ms": 317
+      }
+    ],
+    "firstPageMs": 359,
+    "lastPageMs": 157,
+    "searchMs": 344,
+    "matched": 1,
+    "lastPageRows": 16,
+    "categoryMatches": 21936,
+    "ms": 3266,
+    "cleanup": true,
+    "time": "2026-11-28T03:40:58.751Z"
+  },
+  "seed_count": 3064,
+  "tests": [
+    "prefix and substring",
+    "pagination first/last/jump/page size",
+    "category and favorite filters",
+    "edit/delete index refresh",
+    "schema v1 migration, record preservation",
+    "isolated benchmark cleanup"
+  ],
+  "errors": []
+}

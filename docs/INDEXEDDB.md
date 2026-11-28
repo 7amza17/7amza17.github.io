@@ -25,3 +25,6 @@ V3.2 adalah fondasi, bukan sertifikasi 50.000 entri. Masih ada pembacaan semua r
 
 ## V3.2.1
 Storage Manager dan benchmark terisolasi tersedia di menu Data. Skema database utama tetap 1; tidak ada migrasi tambahan. Lihat `docs/STORAGE_MANAGER.md` untuk cara pakai dan batasan.
+
+## V3.3 — Schema 2
+Upgrade versionchange membangun `sortKey`, `categorySort`, `tokens` (multiEntry) dalam wrapper `words` dengan cursor, tanpa mengganti value/ID. Semua store lama dan indeks lama dipertahankan. Transaksi save membangun ulang field indeks hanya untuk record berubah. Prefix query menggunakan indeks; pagination membaca record halaman berdasarkan ID. Substring, startup, state games dan snapshot diff masih menggunakan memori. Lihat `docs/INDEXED_SEARCH.md`; benchmark 25.000 hanya hasil simulasi sampai pengujian native dilakukan.
