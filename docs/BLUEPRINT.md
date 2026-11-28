@@ -2,7 +2,7 @@
 ## Blueprint pengembangan | V3.0 beta | 28 November 2026
 
 ### 1. Visi dan posisi produk
-Kamus pembelajaran Inggris–Indonesia yang mengubah kata temuan sehari-hari menjadi sesi retrieval practice. Target awal: pelajar IELTS Indonesia; ekspansi TOEFL, TOEIC, Business English setelah validasi. Bukan produk resmi IELTS/Cambridge. Ukur keberhasilan dari kebiasaan belajar, retensi kata 7/30 hari dan kualitas data, bukan klaim kenaikan band.
+Kamus pembelajaran Inggris–Indonesia yang mengubah kata temuan sehari-hari menjadi sesi retrieval practice. Target: pelajar, mahasiswa, profesional dan pengguna umum Indonesia; bahasa Inggris sehari-hari, akademik dan bisnis. Platform independen. Ukur keberhasilan dari kebiasaan belajar, retensi kata 7/30 hari dan kualitas data, bukan klaim kenaikan band.
 
 ### 2. Alur pengguna dan lingkup beta
 Beranda → cari kata dalam Kamus → tambah/edit kata (arti wajib, definisi, contoh, kolokasi, variasi ejaan opsional) → pilih koleksi harian/pribadi/favorit/jatuh tempo/sulit/semua → latihan → umpan balik → pengulangan. Progres mencatat kata unik harian, akurasi, XP, level, streak dan achievement. Target default 10 kata, dapat diubah 1–200. Mode terang/gelap; responsif. Tidak perlu akun. Cadangan JSON dan ekspor CSV. Audio browser bila didukung.
@@ -27,3 +27,6 @@ Static HTML/CSS/JS tanpa build dependency, manifest web app, service worker cach
 
 ### 7. KPI dan release checklist
 Metrik usulan: persentase sesi selesai, pengguna aktif harian/mingguan, retensi D7/D30, recall benar setelah 7/30 hari, jumlah entri dengan sumber diperiksa, bug kehilangan data (target nol). Baseline belum tersedia. P0: data loss, kesalahan makna, gagal membuka aplikasi; P1: mode latihan dan aksesibilitas; P2: polish. Test sebelum publikasi: pencarian dua bahasa, tambah/edit/hapus/favorit, duplikat, permainan satu kata dan match minimal dua, nilai salah/benar dan due, rollover tanggal lokal, impor backup invalid, quota storage, dark mode, ukuran 390/768/1440, offline setelah load pertama. Publikasi setelah akses organisasi dan pengujian runtime terkonfirmasi.
+
+## V3.1 — Bulk Import System
+Platform pembelajaran bahasa Inggris umum. Fitur lokal: CSV/TSV/TXT/JSON/XLSX, paste, mapping, preview, duplikat, validasi, ekspor kandidat master, history/undo aman, template, IPA/sinonim/antonim/CEFR. Detail implementasi dan batasan: `docs/BULK_IMPORT.md`. Admin: dry-run dan apply kandidat master melalui script lokal; revisi seed memperbarui pengguna lama tanpa mereset progres. Integrasi Google Sheets langsung, APKG modern langsung, IndexedDB, admin cloud dan validasi editorial lanjutan belum tersedia.

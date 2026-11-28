@@ -4,3 +4,7 @@
 - Browser: Chromium rendered desktop (1440px) and mobile (390px); no horizontal overflow at 390px. Smoke test passed: search enhance, display definition, add unique personal word, use it in flashcard, XP +10, streak 1, serialization of saved state, MC/reverse/typing/scramble/match each exercised with correct answer. No JS runtime errors observed in smoke test.
 - Limitation: browser policy blocks file and localhost navigation in test environment. Tests used HTML rendered via set_content with an in-memory localStorage substitute, not actual persistent browser storage. No claim of verified reload, real device, accessibility conformance, TTS, service worker offline/install, production Pages or all edge cases. Test these on target origin. Screenshots are actual rendered HTML in test harness; data for test word not included in distribution.
 - Editorial: no independent linguistic or source authenticity review; 200 entries explicitly unverified, other references supplied by user; 224 starter-only words have no full definitions/examples. Audit content rights and brand trademark before public/commercial release.
+
+
+## V3.1
+Uji Chromium menggunakan simulasi localStorage: impor CSV dengan kutipan, duplikasi dan invalid, TSV, JSON, Anki TXT, template XLSX, preview, undo melindungi XP/kata dilatih, rollback kuota, metadata, backup valid, layout mobile; enam game lama lulus uji dasar. Alat admin diuji memakai APKG SQLite sintetis dan master apply pada salinan temporer. Penyimpanan fisik/PWA/cross-browser belum diuji.
