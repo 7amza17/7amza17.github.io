@@ -8,3 +8,7 @@
 
 ## V3.1
 Uji Chromium menggunakan simulasi localStorage: impor CSV dengan kutipan, duplikasi dan invalid, TSV, JSON, Anki TXT, template XLSX, preview, undo melindungi XP/kata dilatih, rollback kuota, metadata, backup valid, layout mobile; enam game lama lulus uji dasar. Alat admin diuji memakai APKG SQLite sintetis dan master apply pada salinan temporer. Penyimpanan fisik/PWA/cross-browser belum diuji.
+
+## V3.2
+Node syntax check; Chromium dengan simulator transaksi IndexedDB (bukan API asli): inisialisasi baru, migrasi legacy dengan kata pribadi, favorit, XP dan histori, bulk import, undo aman, kegagalan kuota atomik dan retry, pemulihan snapshot dalam halaman baru, konflik revisi, status penyimpanan. Tidak ada penulisan data uji ke produksi. Browser environment menolak navigasi file://, localhost, dan origin uji; API IndexedDB pada about:blank ditolak. Pengujian asli di target origin, lintas browser, offline, dan benchmark 50.000 entri masih diperlukan.
+Uji regresi tambahan: pencarian, tambah kata, enam permainan dengan jawaban benar dan transaksi asinkron berhasil pada simulator. Seed aplikasi identik dengan V3.1 (3.064 entri).
