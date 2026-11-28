@@ -15,3 +15,6 @@ Ekspor kandidat master JSON dari preview, telaah arti, sumber, izin publikasi da
 
 ## QA dan roadmap
 Uji Chromium melalui `page.set_content` dan simulasi localStorage: CSV, duplikat, data invalid, pemetaan, TSV, JSON, teks Anki, template XLSX, undo aman, rollback kuota, metadata, kompatibilitas backup, mobile. Pengujian penyimpanan fisik, cross-browser dan PWA produksi diperlukan. Migrasi fondasi IndexedDB tersedia sejak V3.2; uji kapasitas 10.000–50.000 entri, backend/admin autentikasi, sinkronisasi Google Sheets, direct APKG baru, multi-sense, audit sumber dan lisensi adalah roadmap berikutnya.
+
+## V3.2.1
+Benchmark 10.000 baris sintetis dalam database sementara, dan tes upload CSV UI pada simulator berhasil. Kuota dan performa native tetap bergantung perangkat. Lihat `docs/STORAGE_MANAGER.md`.

@@ -1,0 +1,33 @@
+{
+  "environment": "Chromium page.set_content with simulated IndexedDB transactions and simulated storage estimate; native browser origin blocked by administrator",
+  "benchmark": {
+    "count": 10000,
+    "total": 13064,
+    "parseMs": 26,
+    "validationMs": 63,
+    "writeMs": 160,
+    "readMs": 167,
+    "ms": 671,
+    "bytes": 6826541,
+    "time": "2026-11-28T03:23:22.561Z",
+    "cleanup": true
+  },
+  "test_database_removed": true,
+  "ui_csv_import": {
+    "bulk_ui_commit_ms": 1205,
+    "total": 13064,
+    "errors": []
+  },
+  "regression": {
+    "migration": "PASS: fresh, migration, preserved XP/history/favorites, bulk, safe undo, atomic failure/retry, reload, stale writer rejected, status UI (simulated IndexedDB)",
+    "games": "mc passed\nreverse passed\ntyping passed\nscramble passed\nmatch passed\nPASS: add/search and 6 games with asynchronous commit (simulated IndexedDB)"
+  },
+  "seed_count": 3064,
+  "seed_identical_to_v32": true,
+  "limitations": [
+    "No native IndexedDB timing/quota test",
+    "No production origin or physical device test",
+    "Synthetic short rows; real entries and storage overhead differ",
+    "Audit detects structural issues, not linguistic correctness"
+  ]
+}

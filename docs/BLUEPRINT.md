@@ -33,3 +33,6 @@ Platform pembelajaran bahasa Inggris umum. Fitur lokal: CSV/TSV/TXT/JSON/XLSX, p
 
 ## V3.2 — IndexedDB foundation
 Implementasi: empat object store (`words`, `reviews`, `activity`, `meta`), transaksi atomik, revisi antar-tab, migrasi legacy tanpa menghapus backup, rollback, status UI, dan kompatibilitas bulk import. Lihat `docs/INDEXEDDB.md`. Pengujian simulasi selesai; pengujian penyimpanan asli dan kapasitas 50.000 entri masih merupakan release gate. V3.2 lanjutan: query index/cursor, paginasi, worker, kuota/persistensi, SRS adaptif, audit editorial.
+
+## V3.2.1 — Database Storage Manager
+Implementasi dashboard kuota/usage origin, persistent storage opsional, statistik record dan koleksi, audit baca-saja, ekspor JSON, benchmark 10.000 dalam database sementara terisolasi. Hasil simulasi: 13.064 entri terverifikasi, cleanup lulus, upload CSV UI lulus, seed identik. Lihat `docs/STORAGE_MANAGER.md` dan `docs/STORAGE_BENCHMARK.json`. Gate selanjutnya: native IndexedDB benchmark pada browser produksi, kemudian V3.3 pencarian berindeks, cursor/pagination dan optimasi startup untuk 25.000+ entri.

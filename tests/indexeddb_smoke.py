@@ -25,6 +25,6 @@ with sync_playwright() as p:
  load(legacy,snapshot());assert page.evaluate('storageOrigin')=='existing';assert page.evaluate('data.words.length')==3067;assert page.evaluate('xp()')==20
  # Revision conflict: stale writer must not overwrite newer data.
  assert page.evaluate('''async()=>{let other=structuredClone(data);other.goal=25;await dbWrite(other,committed,revision);data.goal=99;return !(await save())&&storageReadOnly&&(await dbRead()).state.goal===25}''')
- load(legacy,snapshot());assert page.evaluate('data.goal')==25;page.locator('nav [data-go="settings"]').click();assert 'IndexedDB aktif' in page.locator('#storage-state').inner_text();page.screenshot(path='/mnt/data/VocabNesia_V32_storage.png',full_page=True)
+ load(legacy,snapshot());assert page.evaluate('data.goal')==25;page.locator('nav [data-go="settings"]').click();assert 'IndexedDB aktif' in page.locator('#storage-state').inner_text();page.screenshot(path='/mnt/data/VocabNesia_V321_migration.png',full_page=True)
  assert not errors,errors
  print('PASS: fresh, migration, preserved XP/history/favorites, bulk, safe undo, atomic failure/retry, reload, stale writer rejected, status UI (simulated IndexedDB)');b.close()

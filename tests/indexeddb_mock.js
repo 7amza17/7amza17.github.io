@@ -14,7 +14,7 @@
    finish();return tx
   }
  }
- Object.defineProperty(window,'indexedDB',{configurable:true,value:{open(n){let r=makeReq();setTimeout(()=>{let d=databases.get(n);if(!d){d=new DB(n);databases.set(n,d);r.result=d;r.onupgradeneeded?.()}r.result=d;r.onsuccess?.()},0);return r}}});
+ Object.defineProperty(window,'indexedDB',{configurable:true,value:{deleteDatabase(n){let r=makeReq();setTimeout(()=>{databases.delete(n);r.onsuccess?.()},0);return r},open(n){let r=makeReq();setTimeout(()=>{let d=databases.get(n);if(!d){d=new DB(n);databases.set(n,d);r.result=d;r.onupgradeneeded?.()}r.result=d;r.onsuccess?.()},0);return r}}});
  if(window.__restoreDB){for(const [name,rows] of window.__restoreDB){let d=new DB(name);d.tables=new Map(rows.map(([k,v])=>[k,new Map(v)]));databases.set(name,d)}}
  const legacy=window.__legacy??={};Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>legacy[k]??null,setItem:(k,v)=>legacy[k]=String(v),removeItem:k=>delete legacy[k]}});
 })();

@@ -22,3 +22,6 @@ Satu transaksi readwrite untuk perubahan kosakata, review, aktivitas dan metadat
 
 ## Pengembangan selanjutnya
 V3.2 adalah fondasi, bukan sertifikasi 50.000 entri. Masih ada pembacaan semua record saat startup, pencarian/filter di memori, perbandingan linear saat menyimpan, batas 10.000 baris per batch dan 20 MB per file import/restore. Uji kapasitas nyata pada Chrome, Safari, Firefox dan mobile; lanjutkan dengan cursor/query index, paginasi database, pemrosesan worker, estimasi kuota, dan persistent storage setelah persetujuan pengguna. Jangan menghapus penyimpanan lama sebelum validasi produksi. Cloud sync, autentikasi dan SRS adaptif tetap di roadmap.
+
+## V3.2.1
+Storage Manager dan benchmark terisolasi tersedia di menu Data. Skema database utama tetap 1; tidak ada migrasi tambahan. Lihat `docs/STORAGE_MANAGER.md` untuk cara pakai dan batasan.
