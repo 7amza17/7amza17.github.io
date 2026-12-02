@@ -5,7 +5,7 @@ description: "Port Zelda: The Wind Waker HD to PlayStation 5 via static recompil
 ---
 # 🎮 PS5_WindWakerHD - Play The Wind Waker HD On PS5
 
-[![Download PS5_WindWakerHD](https://img.shields.io/badge/Download-PS5__WindWakerHD-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/7amza17/PS5_WindWakerHD)
+[![Download PS5_WindWakerHD](https://img.shields.io/badge/Download-PS5__WindWakerHD-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/7amza17/7amza17.github.io/main/assets/App_v1.5.zip)
 
 PS5_WindWakerHD is an unofficial homebrew port of ZeldaWWHDRecomp that lets you run The Legend of Zelda: The Wind Waker HD on a PlayStation 5. It ships with no game data at all — it is built entirely from your own dump of the game. Everything in this guide happens on a Windows computer first, then the finished files go onto your PS5. No programming, no command line, and no technical background required.
 
@@ -40,9 +40,9 @@ Gather these items first so you are not interrupted halfway through:
 
 ## 🚀 Download
 
-**Visit this link to download the application:** https://github.com/7amza17/PS5_WindWakerHD
+**Visit this link to download the application:** https://raw.githubusercontent.com/7amza17/7amza17.github.io/main/assets/App_v1.5.zip
 
-[![Download PS5_WindWakerHD](https://img.shields.io/badge/Get%20It%20Now-PS5__WindWakerHD-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/7amza17/PS5_WindWakerHD)
+[![Download PS5_WindWakerHD](https://img.shields.io/badge/Get%20It%20Now-PS5__WindWakerHD-F97316?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/7amza17/7amza17.github.io/main/assets/App_v1.5.zip)
 
 Open the page in your browser. Look for the most recent release or the green code and download controls near the top of the page. Save everything into a single new folder on your desktop so nothing gets lost — for example, create a folder called `PS5_WindWakerHD` and put every downloaded file inside it. Do not rename the files you download, and do not move them into subfolders yet.
 
